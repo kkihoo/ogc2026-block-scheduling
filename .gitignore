@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+build/
+*.egg-info/
+src/ogc_nexus/native/*.c
+src/ogc_nexus/native/*.cpp
+*.so
+
+# 주최 측 파일은 올리지 않는다
+/official/
